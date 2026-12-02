@@ -1,4 +1,4 @@
 interface:
-  display_name: "PPT Demo"
+  display_name: "PPT Skill"
   short_description: "保留个人图文风格：方块章节、混合字体、照片底纹与讲解动效"
-  default_prompt: "使用 $ppt-demo，按我的图文构图偏好制作可编辑PPT，保留方块章节、混合字体与适配照片的背景感，根据新内容独立排版，渲染检查并实播验证动效。"
+  default_prompt: "使用 $ppt-skill，先参考认可样稿，按我的图文构图偏好制作可编辑PPT。让场景、材料、几何与混合字体共同解释内容，根据新主题独立排版，渲染检查，按需制作并实播验证动效。"

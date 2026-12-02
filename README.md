@@ -1,43 +1,48 @@
-# ppt-demo
+# ppt-skill
 
-一个保留个人审美与制作方式的中文PPT skill：**方块章节、混合中文字体、适配照片的透明底纹、丰富而有主次的图文构图，以及配合讲解的动态变化。** 默认从已认可的绿色方向起步，根据新内容重新设计页面。
+一套保留个人审美与制作方式的中文PPT skill：**场景与材料融入页面，几何关系解释内容，混合字体各有角色，画面丰富而有主次，动态配合讲解。** 从用户确认的成稿学习制作方法，根据新主题独立构图。
 
-核心特色是把材料、观点和几何关系组织成完整画面；追求内容丰富的调研汇报、答辩和公开课表达。它不是只换字的绿色模板，也不把大字号、普通卡片和稀疏留白当作唯一的高级感。
+## 已认可的十页样稿
+
+![大学教学管理十页总览](assets/approved-university/overview.jpg)
+
+[可编辑PPTX](assets/approved-university/deck.pptx) · [逐页预览与构图拆解](references/approved-style.md)
+
+《大学教学管理》于2026-12-02获用户认可。样稿包含政策材料叠放、职责色带、课程设计书页、冲突周历、图文反馈、支持记录、问题台账、指标分式和实施台阶。文字、关系图、记录单与表格主要为原生对象；插画与照片为位图。
+
+确认的是场景、材料、几何和文字协同的方法，不是固定使用校园、绿色或笔记本。保留用户两轮反馈作为检查依据：既避免重复和杂乱，也避免收简后只剩配色、细字与普通表格。
 
 ## 能做什么
 
-- 根据内容关系设计可编辑的汇报、答辩与教学PPT。
-- 使用方块章节、混合中文字体、适配照片和渐隐底纹，保持清楚的阅读路线。
-- 按讲解顺序出现内容，用路径移动解释重排与总量守恒。
-- 渲染逐页检查，并区分“动画结构存在”和“真实播放通过”。
+- 根据内容关系设计可编辑的调研汇报、答辩与教学PPT。
+- 使用方块或斜切章节、混合中文字体、适配图片和渐隐底纹，保持清楚的阅读路线。
+- 按讲解顺序出现内容，用原生路径移动解释过程与总量守恒。
+- 渲染后逐页检查，区分动画结构存在与真实播放通过。
 
-入口中的[个人特色](SKILL.md#首要目标体现这位用户的特色)决定制作取舍；[特色验收表](references/design-method.md#特色验收表)要求用最终画面说明是否做到。动效是这套表达方式的一部分，不替代页面本身的设计。
+从[入口](SKILL.md)开始，按任务读取[认可样稿](references/approved-style.md)、[设计方法](references/design-method.md)、[扩展技巧](references/ppt-techniques.md)、[教学设计](references/lecture-design.md)、[动效](references/motion-design.md)与[技术实现](references/implementation.md)。
 
-## 安装为Codex skill
+## 安装与调用
 
-把仓库克隆到个人skills目录下的`ppt-demo`文件夹。Windows PowerShell示例：
+Windows PowerShell示例：
 
 ```powershell
-git clone https://github.com/Liu-dev1/ppt-demo.git "$env:USERPROFILE/.codex/skills/ppt-demo"
+git clone https://github.com/Liu-dev1/ppt-skill.git "$env:USERPROFILE/.codex/skills/ppt-skill"
 ```
 
-安装完成后，开启能读取新skill的会话，调用：
+自定义`CODEX_HOME`时安装到其`skills`目录；已有同名文件夹时先检查个人修改。安装后在能读取新skill的会话中调用：
 
-> 使用 $ppt-demo，做一份10页的调查方法公开课。风格沿用绿色图文排版，内容保持可编辑，关键推导加入适量动画。
+> 使用 $ppt-skill，做一份10页调查方法公开课。参考已认可样稿的图文组织方式，根据新内容独立排版，关键推导加入适量动画。
 
-自定义`CODEX_HOME`的用户应安装到其`skills`目录。文件夹已存在时，检查内容后更新，不覆盖个人修改。Python依赖、示例和PowerPoint工具使用方法见[技术实现](references/implementation.md)。仅阅读skill无需安装Python库。
+仅阅读skill无需Python依赖。生成代码示例需要[requirements.txt](requirements.txt)中的库；PowerPoint动效和渲染脚本需要Windows桌面PowerPoint，使用见[技术实现](references/implementation.md)。
 
-## 目录
+## 随附资源与验证边界
 
-- [SKILL.md](SKILL.md)：入口和制作工作流。
-- [references](references)：设计方法、扩展技巧、教学设计、动效与实现。
-- [examples/build_units.py](examples/build_units.py)：无外部图片的36单位重排示例。
-- [scripts](scripts)：原生动效与PDF/PNG导出工具。
+- [assets/approved-university](assets/approved-university)：认可的新稿、十页总览和逐页PNG。
+- [examples/build_units.py](examples/build_units.py)：无需外部图片的两页36单位重排示例。
+- [scripts](scripts)：原生动效和PDF/PNG导出工具。
 
-默认绿色方向来自本次用户偏好，新的品牌与用途优先。仓库不含用户提供的原始PPT、截图、聊天原文、密钥或虚拟环境。示例数字为虚构教学数据。未包含第三方商业模板或原作者作品截图；外部学习资料保留原作者链接。
+基础淡入、路径动画及示例视频导出已在Windows桌面PowerPoint实测；Morph未完成跨版本验证。网站预览、PDF、WPS与实际播放可能不同，最终稿仍需在目标环境检查。认可样稿是一次完整风格确认，跨行业和跨课型的稳定性需要继续实测。
 
-## 验证边界
+样稿内容包含方案示例，不是某所大学已实现的成果。AI生成场景属于示意素材；写作照片为Yender Gonzalez的[Unsplash作品](https://unsplash.com/photos/person-writing-on-white-paper-pKSygGpQmZE)，政策和图片出处保留在备注与[素材说明](references/approved-style.md#素材与事实边界)中。
 
-路径动画与淡入的基础方法已在Windows桌面PowerPoint实测。本机曾拒绝Morph的COM设置，不能声称已完成跨版本Morph验证。网站预览、PDF和WPS的呈现可能不同；请在最终播放环境检查。示例不需要图片生成服务或API密钥。
-
-2026-12-02已运行本仓库独立示例，完成两页PPT、34条原生移动路径、MP4导出及PDF/PNG渲染；skill格式和本地文档引用检查通过。自动化运行结果不代替最终课件的逐页与实播检查。
+仓库不收录用户原始参考PPT、参考截图、含原稿截图的对照图、本机路径、密钥或运行环境。示例可用于学习构图方法，不能将示意材料冒充真实调研结论。
