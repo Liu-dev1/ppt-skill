@@ -1,4 +1,4 @@
 interface:
   display_name: "PPT Demo"
-  short_description: "设计可编辑中文PPT，结合内容构图、适配图片、教学讲解及原生动画"
-  default_prompt: "使用 $ppt-demo，根据我的主题与资料设计可编辑PPT，沿用已选视觉方向，渲染检查；需要动效时实播验证。"
+  short_description: "保留个人图文风格：方块章节、混合字体、照片底纹与讲解动效"
+  default_prompt: "使用 $ppt-demo，按我的图文构图偏好制作可编辑PPT，保留方块章节、混合字体与适配照片的背景感，根据新内容独立排版，渲染检查并实播验证动效。"
